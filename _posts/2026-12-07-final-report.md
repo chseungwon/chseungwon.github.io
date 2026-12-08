@@ -50,6 +50,7 @@ media_subpath: /assets/img/posts/final/
   4. 한계
   5. 결론
   6. 역할 분담
+
 ---
 
 ## Ⅰ. 프로젝트 소개
