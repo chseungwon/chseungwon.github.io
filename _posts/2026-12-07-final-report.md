@@ -14,7 +14,7 @@ media_subpath: /assets/img/posts/final/
 - 최승원, 경영학부
 - 하민우, 전기공학부
 
-**Video:** (유튜브 링크)
+**Video:** [https://www.youtube.com/watch?v=fewGd_bGiqg](https://www.youtube.com/watch?v=fewGd_bGiqg)
 
 ## 목차
 - **Ⅰ. 프로젝트 소개**
